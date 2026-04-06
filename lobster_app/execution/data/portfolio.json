@@ -1,0 +1,37 @@
+{
+  "cash": 78450.0,
+  "initial_cash": 100000,
+  "positions": {
+    "600519.SH": {
+      "quantity": 12,
+      "avg_cost": 1806.6666666666667
+    }
+  },
+  "trade_history": [
+    {
+      "timestamp": "2026-03-28T14:08:43.573517",
+      "symbol": "600519.SH",
+      "action": "BUY",
+      "quantity": 10,
+      "price": 1800.0,
+      "amount": 18000.0
+    },
+    {
+      "timestamp": "2026-03-28T14:08:43.573517",
+      "symbol": "600519.SH",
+      "action": "BUY",
+      "quantity": 5,
+      "price": 1820.0,
+      "amount": 9100.0
+    },
+    {
+      "timestamp": "2026-03-28T14:08:43.574518",
+      "symbol": "600519.SH",
+      "action": "SELL",
+      "quantity": 3,
+      "price": 1850.0,
+      "amount": 5550.0
+    }
+  ],
+  "saved_at": "2026-03-28T14:08:43.575518"
+}

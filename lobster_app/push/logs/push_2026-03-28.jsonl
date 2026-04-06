@@ -1,0 +1,13 @@
+{"timestamp": "2026-03-28T14:12:48.205006", "title": "📊 每日简报 - 03月28日", "template": "morning_brief", "priority": "normal", "trade_date": "2026-03-28"}
+{"timestamp": "2026-03-28T14:13:28.172502", "title": "📊 每日简报 - 03月28日", "template": "morning_brief", "priority": "normal", "trade_date": "2026-03-28"}
+{"timestamp": "2026-03-28T14:13:28.173493", "title": "🎯 600519.SH 🟢 买入", "template": "intraday_alert", "priority": "normal", "trade_date": "2026-03-28"}
+{"timestamp": "2026-03-28T14:13:28.173493", "title": "📈 收盘复盘 - 03月28日 🟢", "template": "closing_review", "priority": "normal", "trade_date": "2026-03-28"}
+{"timestamp": "2026-03-28T14:13:28.174492", "title": "🚨 告警: RISK", "template": "error_alert", "priority": "high", "trade_date": null}
+{"timestamp": "2026-03-28T14:13:28.174492", "title": "⚠️ 600519.SH 🟢 买入", "template": "intraday_alert", "priority": "normal", "trade_date": "2026-03-28"}
+{"timestamp": "2026-03-28T14:29:11.299904", "title": "🚨 告警: morning_run", "template": "error_alert", "priority": "high", "trade_date": null}
+{"timestamp": "2026-03-28T14:29:11.302904", "title": "🚨 告警: close_run", "template": "error_alert", "priority": "high", "trade_date": null}
+{"timestamp": "2026-03-28T14:30:05.246454", "title": "🚨 告警: morning_run", "template": "error_alert", "priority": "high", "trade_date": null}
+{"timestamp": "2026-03-28T14:30:05.248456", "title": "🚨 告警: close_run", "template": "error_alert", "priority": "high", "trade_date": null}
+{"timestamp": "2026-03-28T14:30:48.828946", "title": "🚨 告警: morning_run", "template": "error_alert", "priority": "high", "trade_date": null}
+{"timestamp": "2026-03-28T14:30:48.831945", "title": "🚨 告警: close_run", "template": "error_alert", "priority": "high", "trade_date": null}
+{"timestamp": "2026-03-28T14:32:11.475370", "title": "📊 每日简报 - 03月28日", "template": "morning_brief", "priority": "normal", "trade_date": "2026-03-28"}

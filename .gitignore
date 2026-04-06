@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# 虚拟环境
+.venv/
+venv/
+env/
+
+# 密钥与配置（禁止提交真实密钥）
+lobster_app/configs/.env
+*.env
+!*.env.example
+
+# 日志
+lobster_app/logs/*.log
+lobster_app/logs/*.log.*
+
+# 数据缓存
+lobster_app/data/
+*.csv
+*.parquet
+*.h5
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 测试覆盖率
+.coverage
+htmlcov/
+.pytest_cache/

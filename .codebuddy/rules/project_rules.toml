@@ -1,0 +1,36 @@
+# CodeBuddy 项目规则
+# 此文件被 CodeBuddy AI 助手读取，定义本项目的开发规范。
+
+[project]
+name = "lobster_agent"
+language = "python"
+framework = "none"
+description = "金融小龙虾 Agent — LLM 驱动的模拟盘量化交易 Agent"
+
+[safety]
+# 最高优先级安全规则
+forbidden_actions = [
+    "接入真实经纪商 API",
+    "修改 PAPER_TRADE_ONLY 为 false",
+    "删除 risk/ 模块的安全校验",
+    "硬编码 API Key",
+    "在 alpha_core/ 目录写入业务逻辑"
+]
+
+[conventions]
+python_version = "3.10+"
+venv_path = ".venv"
+log_library = "loguru"
+http_library = "httpx"
+data_library = "pandas"
+config_library = "python-dotenv"
+
+[modules]
+alpha_core = "底层量化库预留目录，禁止手写业务逻辑"
+agents = "LLM Agent 决策入口"
+data_pipeline = "行情/新闻/财报数据获取"
+skills = "统一交易 Skill 接口"
+decision = "策略逻辑与信号生成"
+risk = "风控校验（所有交易必须过此模块）"
+execution = "模拟盘执行引擎"
+push = "微信推送"

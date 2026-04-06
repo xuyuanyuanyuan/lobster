@@ -1,0 +1,2 @@
+{"timestamp":"2026-03-28T13:44:36.901844","log_type":"system","level":"INFO","message":"金融小龙虾 Agent 启动","details":null,"error":null,"event":"STARTUP","module_name":null,"duration_ms":null,"environment":{"python_version":"3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]","platform":"Windows-11-10.0.26200-SP0"}}
+{"timestamp":"2026-03-28T13:44:36.903838","log_type":"system","level":"INFO","message":"模块 data_pipeline 加载成功","details":null,"error":null,"event":"MODULE_LOAD","module_name":"data_pipeline","duration_ms":150,"environment":null}
